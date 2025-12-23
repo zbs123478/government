@@ -1,0 +1,41 @@
+[versions]
+# 修复：使用正确的 AGP 版本
+agp = "8.3.0"  # 或 "8.2.2"，不要用 8.13.2
+
+# 更新依赖版本以匹配 compileSdk 34-36
+junit = "4.13.2"
+ext-junit = "1.1.5"
+espresso-core = "3.5.1"
+appcompat = "1.6.1"
+material = "1.10.0"  # 1.13.0 可能太新了，先用稳定版
+activity = "1.8.0"
+constraintlayout = "2.1.4"
+
+# 导航组件更新到与 compileSdk 36 兼容的版本
+navigation-fragment = "2.7.5"
+navigation-ui = "2.7.5"
+
+# 可选：添加核心ktx
+core-ktx = "1.12.0"
+
+[libraries]
+# 测试依赖
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "ext-junit" }
+espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espresso-core" }
+
+# 主要依赖
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+
+# 导航组件 - 修复引用名
+navigation-fragment = { group = "androidx.navigation", name = "navigation-fragment", version.ref = "navigation-fragment" }
+navigation-ui = { group = "androidx.navigation", name = "navigation-ui", version.ref = "navigation-ui" }
+
+# 可选添加
+core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "core-ktx" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }

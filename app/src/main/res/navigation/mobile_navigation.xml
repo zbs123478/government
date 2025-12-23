@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_home">
+
+    <!-- 首页 -->
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.government.HomeFragment"
+        android:label="首页"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- 市场预警 -->
+    <fragment
+        android:id="@+id/navigation_market"
+        android:name="com.example.government.MarketFragment"
+        android:label="市场预警"
+        tools:layout="@layout/activity_market_alert" />
+
+    <!-- 人才目录 -->
+    <fragment
+        android:id="@+id/navigation_talent"
+        android:name="com.example.government.TalentFragment"
+        android:label="人才目录"
+        tools:layout="@layout/activity_talent_directory" />
+
+    <!-- 模型分析 -->
+    <fragment
+        android:id="@+id/navigation_analysis"
+        android:name="com.example.government.AnalysisFragment"
+        android:label="模型分析"
+        tools:layout="@layout/activity_market_alert" />
+
+    <!-- 我的 -->
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.example.government.ProfileFragment"
+        android:label="我的"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>

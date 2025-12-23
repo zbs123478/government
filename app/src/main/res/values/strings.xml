@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Government App</string>  <!-- 或你想要的应用名称 -->
+
+    <!-- 之前 bottom_nav_menu 需要的字符串 -->
+    <string name="nav_home">首页</string>
+    <string name="nav_warning">市场预警</string>
+    <string name="nav_talent">人才目录</string>
+    <string name="nav_analysis">模型分析</string>
+    <string name="nav_profile">个人中心</string>
+</resources>
